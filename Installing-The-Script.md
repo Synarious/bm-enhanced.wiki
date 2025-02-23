@@ -8,7 +8,7 @@
 * Pin Tampermonkey so its easy to find
 > ![pin it](https://i.imgur.com/d5q6GIY.png)
 
-## Installing The Script
+# Installing The Script
 * Open https://www.battlemetrics.com/rcon 
 * Click "Create New Script" from pinned button in Chrome.
 > ![Create New Script](https://i.imgur.com/ziipIDh.png)
