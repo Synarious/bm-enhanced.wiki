@@ -11,6 +11,7 @@
 > ![Create New Script](https://i.imgur.com/ziipIDh.png)
 * Delete all placeholder text within the newly created script, so its empty!
 > ![2025-03-17_16-51-12](https://github.com/user-attachments/assets/94c89782-c008-40b6-8f51-58171ed3f561)
+* Leave the tab as open and now find the script, see below!
 
 # Finding The Script
 * **Find file bm-toolkit-desktop.min.js** which is customizable for your **specific** community.
