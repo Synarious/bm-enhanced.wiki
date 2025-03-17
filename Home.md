@@ -10,3 +10,5 @@ If you're developer, please fork this repo and work within your own to take adva
 If you're user, please have ready the materials supplied to you by trusted person that you will use later.
 
 Next... head to "Installing The Userscript" 
+
+### See [Getting Started Wiki](https://github.com/Synarious/bm-userscript/wiki )
