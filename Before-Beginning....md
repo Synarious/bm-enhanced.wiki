@@ -1,8 +1,5 @@
 # Battlemetrics Tampermonkey Script
 > ![brief example of log coloring feature.](https://i.imgur.com/BNcANQl.png)
 
-# Installing Tampermonkey (required)
-https://github.com/Cephomet/bm-userscript/wiki/Installing-The-Script#installing-tampermonkey
-
-# Installing The Script 
-https://github.com/Cephomet/bm-userscript/wiki/Installing-The-Script#installing-tampermonkey
+> [!CAUTION]
+> Only install userscripts if you can understand their purpose, or trust someone who can. If you fork this repo for your own community, its highly encouraged to use 2 Factor Security & GPG signing for any Github users associated with your project. 
