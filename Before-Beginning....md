@@ -7,6 +7,6 @@
 # What kind of user are you?
 If you're developer, please fork this repo and work within your own to take advantage of Github actions designed into this project.
 
-If you're user, please follow URLs supplied to you by trusted person that you will use later.
+If you're user, please have ready the materials supplied to you by trusted person that you will use later.
 
 Next... head to "Installing The Userscript" 
