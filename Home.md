@@ -11,4 +11,4 @@ If you're user, please have ready the materials supplied to you by trusted perso
 
 Next... head to "Installing The Userscript" 
 
-### See [Getting Started Wiki](https://github.com/Synarious/bm-userscript/wiki )
+### See [Getting Started Wiki](https://github.com/Synarious/bm-userscript/wiki ) on how to install & more.
