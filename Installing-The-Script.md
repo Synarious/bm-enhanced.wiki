@@ -8,6 +8,7 @@
 # Creating New Empty Script
 * Open https://www.battlemetrics.com/rcon 
 * Click "Create New Script" from pinned button in Chrome.
+* Delete all placeholder text within the newly created script, so its empty!
 > ![Create New Script](https://i.imgur.com/ziipIDh.png)
 
 # Finding The Script
