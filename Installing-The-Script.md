@@ -11,7 +11,7 @@
 > ![Create New Script](https://i.imgur.com/ziipIDh.png)
 
 # Applying The Script
-* **Find file bm-toolkit-desktop.min.js** which is customizable for your **specific **community.
+* **Find file bm-toolkit-desktop.min.js** which is customizable for your **specific** community.
 * **Open the file in as "RAW"** on Github by clicking button in upper right of the bm-toolkit-desktop.min.js on github. The file is located at root of the GitHub in your respective repo. 
 
 > [!TIP]
