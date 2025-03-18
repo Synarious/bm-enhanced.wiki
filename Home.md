@@ -4,7 +4,7 @@
 > [!CAUTION]
 > Only install userscripts if you can understand their purpose or you trust person supplying the script. Never run userscripts that appear obfuscated when [Unminifed](https://unminify.com/). (For Devs Only ->) Its encouraged to use 2 Factor Security & GPG signing for your repo project when forking. 
 
-# What kind of user are you?
+# Before Starting
 * If you're developer, please fork this repo and work within your own to take advantage of Github actions designed into this project.
 * If you're user, have ready the "bm-toolkit-desktop.min.js" URL configured for your community, supplied to you by trusted member. Here is an unconfigured URL below, it should look similar to this (replacing Synarious)
 
