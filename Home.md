@@ -1,5 +1,5 @@
 # Battlemetrics Tampermonkey Script
-> ![brief example of log coloring feature.](https://i.imgur.com/BNcANQl.png)
+> ![2025-03-18_18-46-44](https://github.com/user-attachments/assets/a787b655-8cd0-4798-a9a7-11043c5a5e36)
 
 > [!CAUTION]
 > Only install userscripts if you can understand their purpose or you trust person supplying the script. Never run userscripts that appear obfuscated when [Unminifed](https://unminify.com/). (For Devs Only ->) Its encouraged to use 2 Factor Security & GPG signing for your repo project when forking. 
