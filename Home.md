@@ -10,5 +10,5 @@
 
 `https://raw.githubusercontent.com/Synarious/bm-userscript/refs/heads/main/bm-toolkit-desktop.min.js`
 
-## Next... head to "Installing The Userscript" on the sidebar.
+## Next... head to "Installing The Userscript" [Installing The Userscript](https://github.com/Synarious/bm-userscript/wiki/2.-Installing-The-Script)
 
