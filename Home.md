@@ -8,6 +8,4 @@
 * If you're a developer, please fork this repo and work within your own to take advantage of Github actions and Github pages.
 * If you're a user, make sure you have a URL provided to you by someone of your community. Do not use main repo here as it will lack customization
 
-`https://raw.githubusercontent.com/Synarious/bm-userscript/refs/heads/main/bm-toolkit-desktop.min.js`
-
 ## Next... head to [Installing The Userscript](https://github.com/Synarious/bm-userscript/wiki/2.-Installing-The-Script) on the sidebar.
